@@ -8,57 +8,91 @@
   <meta name="color-scheme" content="dark" />
   <title>DashDesk Testversion · BitBins</title>
   <link rel="canonical" href="https://bitbins.de/download.html" />
-  <meta property="og:title" content="DashDesk Testversion · BitBins" />
-  <meta property="og:url" content="https://bitbins.de/download.html" />
-  <link rel="stylesheet" href="assets/fonts/fonts.css" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="apple-touch-icon" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/dashdesk.css" />
+  <link rel="icon" href="assets/img/dashdesk/dashdesk.png" />
 </head>
 <body>
-  <canvas id="matrix" aria-hidden="true"></canvas>
-  <div class="bg-overlay" aria-hidden="true"></div>
+  <div class="space" aria-hidden="true"><i class="orb orb--a"></i><i class="orb orb--b"></i><i class="streak"></i><i class="streak"></i><i class="streak"></i></div>
 
-  <header class="legalhead">
-    <a class="legalhead__brand" href="index.html">
-      <img src="logo.svg" width="139" height="139" alt="" aria-hidden="true" />
-      <span>Bit<span class="accent">Bins</span></span>
-    </a>
-    <a class="legalhead__back" href="index.html">&larr; zur Startseite</a>
+  <header class="top">
+    <strong><img src="assets/img/dashdesk/dashdesk.png" alt="" /> DashDesk</strong>
+    <a href="#funktionen" data-en="Features">Funktionen</a>
+    <a href="#handbuch" data-en="Manual">Handbuch</a>
+    <a href="#recht" data-en="Legal">Rechtliches</a>
+    <a href="#download">Download</a>
+    <button type="button" class="lang" id="lang">English</button>
   </header>
-  <main class="legal">
-    <h1>DashDesk – Testversion</h1>
-    <p><strong>Achtung: DashDesk befindet sich im Testbetrieb (Beta).</strong> Dies ist keine fertige
-      Endversion. Die Software kann Fehler enthalten, abstürzen oder sich unerwartet verhalten.</p>
-    <p><em>English: DashDesk is a test (beta) version, not a final release. It may contain errors.</em></p>
 
-    <h2>Vor dem Download</h2>
-    <ul>
-      <li>Kostenlos, nur zum Testen und nur für private, nicht-kommerzielle Nutzung.</li>
-      <li>Kein Anspruch auf Support, Updates oder ständige Verfügbarkeit. Der Download kann jederzeit entfernt werden.</li>
-      <li>Sichern Sie wichtige Daten, bevor Sie die Testversion installieren.</li>
-      <li>Der Installer ist nicht digital signiert. Windows SmartScreen kann deshalb „Unbekannter Herausgeber“ melden.</li>
-      <li>Es gelten die Nutzungsbedingungen (einschließlich Haftungsregelung) und die Datenschutzerklärung der App.</li>
-    </ul>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="badge" data-en="Test phase (beta) – not a final release">Testphase (Beta) – keine Endversion</span>
+        <h1>DashDesk</h1>
+        <p class="lead" data-en="A slim bar with tiles for what you want to keep in view while working. Runs locally: no account, no ads, no tracking.">Eine schmale Leiste mit Kästchen für das, was du beim Arbeiten im Blick haben möchtest. Läuft lokal: kein Konto, keine Werbung, kein Tracking.</p>
+        <a class="cta" href="#download" data-en="Get the test version">Zur Testversion</a>
+      </div>
+      <div class="demo" aria-hidden="true">
+        <div class="bar glass"><img src="assets/img/dashdesk/quick-pc.png" alt="" /><img src="assets/img/dashdesk/bar-weather.png" alt="" /><img src="assets/img/dashdesk/bar-music.png" alt="" /><img src="assets/img/dashdesk/quick-folder.png" alt="" /><img src="assets/img/dashdesk/quick-downloads.png" alt="" /><img src="assets/img/dashdesk/quick-onedrive.png" alt="" /></div>
+        <div class="glass"><h3>CPU · RAM</h3><div class="meter"><i></i></div><div class="meter"><i></i></div></div>
+        <div class="glass"><div class="clock" id="clock">12:00:00</div></div>
+        <div class="glass"><h3>Player</h3><div class="eq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="glass"><h3>Weather</h3><div class="sun"></div></div>
+      </div>
+    </section>
 
-    <h2>Dokumente</h2>
-    <ul>
-      <li><a href="assets/docs/DashDesk-Lizenz-de.pdf" target="_blank" rel="noopener">Nutzungsbedingungen</a> (<a href="assets/docs/DashDesk-Lizenz-en.pdf" target="_blank" rel="noopener">English</a>)</li>
-      <li><a href="assets/docs/DashDesk-Datenschutz-de.pdf" target="_blank" rel="noopener">Datenschutzerklärung der App</a> (<a href="assets/docs/DashDesk-Datenschutz-en.pdf" target="_blank" rel="noopener">English</a>)</li>
-      <li><a href="assets/docs/DashDesk-Handbuch-de.pdf" target="_blank" rel="noopener">Benutzerhandbuch</a> (<a href="assets/docs/DashDesk-Handbuch-en.pdf" target="_blank" rel="noopener">English</a>)</li>
-    </ul>
+    <section id="funktionen">
+      <h2 data-en="Features">Funktionen</h2>
+      <div class="grid">
+      <div class="glass reveal"><h3 data-en="Hardware monitor">Hardware-Monitor</h3><p data-en="CPU, memory, graphics, network, battery and drives.">Prozessor, Speicher, Grafikkarte, Netzwerk, Akku und Laufwerke.</p></div>
+      <div class="glass reveal"><h3 data-en="Calendar">Kalender</h3><p data-en="Month view with clock, Outlook and iCal links.">Monatsansicht mit Uhr, Outlook und iCal-Links.</p></div>
+      <div class="glass reveal"><h3 data-en="Weather">Wetter</h3><p data-en="From MET Norway, only if you turn it on.">Von MET Norway, nur wenn du es einschaltest.</p></div>
+      <div class="glass reveal"><h3 data-en="Music player">Musik-Player</h3><p data-en="Play a folder, classic or ring design.">Ordner abspielen, klassisches oder Ring-Design.</p></div>
+      <div class="glass reveal"><h3 data-en="Reminders">Erinnerungen</h3><p data-en="Tasks with alarm and ringtone.">Aufgaben mit Alarm und Klingelton.</p></div>
+      <div class="glass reveal"><h3 data-en="Gallery &amp; Quick Access">Gallery &amp; Quick Access</h3><p data-en="Photo slideshow and quick access to folders and apps.">Diashow deiner Bilder und schneller Zugriff auf Ordner und Apps.</p></div>
+      </div>
+    </section>
 
-    <h2>Download</h2>
-    <p>Version 2026.5.0 · Windows 10 (ab 1809) / Windows 11, 64 Bit · ca. 78 MB</p>
-    <p>Mit dem Download bestätigen Sie, dass Sie die Hinweise zur Testversion und die
-      <a href="assets/docs/DashDesk-Lizenz-de.pdf" target="_blank" rel="noopener">Nutzungsbedingungen</a> gelesen haben.</p>
-    <p><a class="btn btn--primary" href="assets/downloads/DashDesk-Setup-2026.5.0.exe" download>DashDesk Testversion herunterladen</a></p>
-    <p>SHA-256 zur Prüfung der Datei:<br /><code>251e2b2c44b2896f35de3aaf1a304862<wbr />8b46f1299392f9ae974020b32d7d5043</code></p>
+    <section id="handbuch">
+      <h2 data-en="User manual">Benutzerhandbuch</h2>
+    <details class="glass reveal"><summary data-en="Install and first start">Installieren und erster Start</summary><div data-en="Windows 11 or Windows 10 (1809+), 64-bit. Run the installer and accept the terms. It is not signed: at the SmartScreen prompt, choose “More info” › “Run anyway” only if the file came from this page and the checksum matches. On first start you decide whether weather is loaded (default: no).">Windows 11 oder Windows 10 (ab 1809), 64 Bit. Installer starten, Bedingungen bestätigen. Er ist nicht signiert: Bei der SmartScreen-Meldung „Weitere Informationen“ › „Trotzdem ausführen“ nur wählen, wenn die Datei von dieser Seite stammt und die Prüfsumme passt. Beim ersten Start entscheidest du, ob Wetter geladen wird (Voreinstellung: nein).</div></details>
+    <details class="glass reveal"><summary data-en="Bar and tiles">Leiste und Kästchen</summary><div data-en="Click an icon to open its tile, click again to close it. Bar and tiles can be dragged. Right-click the tray icon to hide, arrange or quit.">Klick auf ein Symbol öffnet das Kästchen, ein zweiter schließt es. Leiste und Kästchen lassen sich verschieben. Rechtsklick auf das Symbol im Infobereich: ausblenden, anordnen, beenden.</div></details>
+    <details class="glass reveal"><summary data-en="Settings">Einstellungen</summary><div data-en="Language, autostart, glass design, bar layout, calendars, weather &amp; privacy.">Sprache, Autostart, Glas-Design, Lage der Leiste, Kalender sowie Wetter &amp; Datenschutz.</div></details>
+    <details class="glass reveal"><summary data-en="Uninstall and delete data">Deinstallieren und Daten löschen</summary><div data-en="Windows Settings › Apps › DashDesk. All data: delete the folders <code>%APPDATA%\WidgetApp</code> and <code>%LOCALAPPDATA%\WidgetApp</code>.">Windows-Einstellungen › Apps › DashDesk. Alle Daten: die Ordner <code>%APPDATA%\WidgetApp</code> und <code>%LOCALAPPDATA%\WidgetApp</code> löschen.</div></details>
+    <details class="glass reveal"><summary data-en="Troubleshooting">Hilfe bei Problemen</summary><div data-en="Bar gone: start DashDesk again. Temperature “n/a”: sensor not readable without extra rights. Report errors to <a href='mailto:info@bitbins.de'>info@bitbins.de</a>.">Leiste verschwunden: DashDesk erneut starten. Temperatur „n/a“: Sensor ohne Zusatzrechte nicht lesbar. Fehler melden an <a href="mailto:info@bitbins.de">info@bitbins.de</a>.</div></details>
+      <p><span data-en="Full manual:">Vollständiges Handbuch:</span> <a href="assets/docs/DashDesk-Handbuch-de.pdf" target="_blank" rel="noopener">PDF Deutsch</a> · <a href="assets/docs/DashDesk-Handbuch-en.pdf" target="_blank" rel="noopener">PDF English</a></p>
+    </section>
 
-    <p class="legal__meta">Stand: Dezember 2026</p>
-    <p class="legal__nav"><a href="impressum.html">Impressum</a> &middot; <a href="datenschutz.html">Datenschutzerklärung</a> &middot; <a href="index.html">Zur Startseite</a></p>
+    <section id="recht">
+      <h2 data-en="Test phase and legal">Testphase und Rechtliches</h2>
+      <div class="glass warn reveal">
+        <h3 data-en="About the test phase">Hinweis zur Testphase</h3>
+        <p data-en="DashDesk is an unfinished test version. It may contain errors, crash or behave unexpectedly. It is provided free of charge for private, non-commercial use only. There is no entitlement to support, updates or availability. Back up important data before installing. Readings and weather data are indicative only, not for safety-critical decisions. Liability is governed by the terms of use; statutory liability, e.g. for intent, gross negligence or injury to life, body or health, is unaffected.">DashDesk ist eine unfertige Testversion. Sie kann Fehler enthalten, abstürzen oder sich unerwartet verhalten. Sie wird kostenlos und nur für private, nicht-kommerzielle Nutzung bereitgestellt. Es gibt keinen Anspruch auf Support, Updates oder Verfügbarkeit. Sichere wichtige Daten vor der Installation. Angezeigte Messwerte und Wetterdaten sind Richtwerte, nicht für sicherheitskritische Entscheidungen. Für die Haftung gelten die Nutzungsbedingungen; die gesetzliche Haftung, etwa bei Vorsatz, grober Fahrlässigkeit oder Verletzung von Leben, Körper oder Gesundheit, bleibt unberührt.</p>
+      </div>
+      <p></p>
+    <details class="glass reveal"><summary data-en="Terms of use and licences">Nutzungsbedingungen und Lizenzen</summary><div data-en="The full document applies: see the PDF links under Download.">Maßgeblich ist das vollständige Dokument: <a href="assets/docs/DashDesk-Lizenz-de.pdf" target="_blank" rel="noopener">PDF Deutsch</a> · <a href="assets/docs/DashDesk-Lizenz-en.pdf" target="_blank" rel="noopener">PDF English</a> · <a href="assets/docs/DashDesk-THIRD-PARTY-NOTICES.txt" target="_blank">Komponenten Dritter</a></div></details>
+    <details class="glass reveal"><summary data-en="App privacy">Datenschutz der App</summary><div data-en="The app works locally: no account, no ads, no analytics. It connects to the internet only for weather and calendar links you enter, and only after you choose to.">Die App arbeitet lokal: kein Konto, keine Werbung, keine Analyse. Internetzugriffe nur für Wetter und eingetragene Kalender-Links, jeweils erst nach deiner Auswahl.</div></details>
+    <details class="glass reveal"><summary data-en="Privacy of this page">Datenschutz dieser Seite</summary><div data-en="No cookies, no tracking, no external services. Only your language choice is stored in your browser. When you visit or download, the host processes server log data (e.g. IP address, time). Controller, legal bases and your rights: <a href='datenschutz.html'>website privacy policy (German)</a>.">Keine Cookies, kein Tracking, keine externen Dienste. Gespeichert wird nur die Sprachwahl lokal in deinem Browser. Beim Aufruf und Download verarbeitet der Hoster Server-Logdaten (z. B. IP-Adresse, Zeitpunkt). Verantwortlicher, Rechtsgrundlagen und deine Rechte: <a href="datenschutz.html">Datenschutzerklärung der Website</a>.</div></details>
+    <details class="glass reveal"><summary data-en="Legal notice">Impressum</summary><div data-en="Jonas Shojaei, Hamburg, Germany · <a href='mailto:info@bitbins.de'>info@bitbins.de</a> · <a href='impressum.html'>Full legal notice (German)</a>">Jonas Shojaei, Hamburg, Deutschland · <a href="mailto:info@bitbins.de">info@bitbins.de</a> · <a href="impressum.html">Vollständiges Impressum</a></div></details>
+      <p><span data-en="App privacy policy:">Datenschutzerklärung der App:</span> <a href="assets/docs/DashDesk-Datenschutz-de.pdf" target="_blank" rel="noopener">PDF Deutsch</a> · <a href="assets/docs/DashDesk-Datenschutz-en.pdf" target="_blank" rel="noopener">PDF English</a><br /><span data-en="Terms of use:">Nutzungsbedingungen:</span> <a href="assets/docs/DashDesk-Lizenz-de.pdf" target="_blank" rel="noopener">PDF Deutsch</a> · <a href="assets/docs/DashDesk-Lizenz-en.pdf" target="_blank" rel="noopener">PDF English</a></p>
+    </section>
+
+    <section id="download">
+      <h2 data-en="Download the test version">Testversion herunterladen</h2>
+      <div class="glass reveal">
+        <p>Version 2026.5.0 · Windows 10/11 (64 Bit) · ca. 78 MB</p>
+        <label class="consent"><input type="checkbox" id="agree" />
+          <span data-en="I have read the test phase notice, the <a href='assets/docs/DashDesk-Lizenz-en.pdf' target='_blank'>terms of use</a> and the <a href='assets/docs/DashDesk-Datenschutz-en.pdf' target='_blank'>privacy policy</a> and I agree.">Ich habe den Hinweis zur Testphase, die <a href="assets/docs/DashDesk-Lizenz-de.pdf" target="_blank">Nutzungsbedingungen</a> und die <a href="assets/docs/DashDesk-Datenschutz-de.pdf" target="_blank">Datenschutzerklärung</a> gelesen und bin einverstanden.</span></label>
+        <a class="cta" id="dl" data-href="assets/downloads/DashDesk-Setup-2026.5.0.exe" aria-disabled="true" download data-en="Download DashDesk (test version)">DashDesk Testversion herunterladen</a>
+        <noscript><p>Für den Download wird JavaScript benötigt.</p></noscript>
+        <p>SHA-256: <code>251e2b2c44b2896f35de3aaf1a3048628b46f1299392f9ae974020b32d7d5043</code></p>
+      </div>
+    </section>
   </main>
 
-  <script src="assets/js/main.js" defer></script>
+  <footer>
+    <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="index.html">BitBins</a><br />
+    <span data-en="Windows is a trademark of the Microsoft group of companies. As of December 2026">Windows ist eine Marke der Microsoft-Unternehmensgruppe. Stand: Dezember 2026</span>
+  </footer>
+  <script src="assets/js/dashdesk.js" defer></script>
 </body>
 </html>
