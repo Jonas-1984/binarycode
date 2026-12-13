@@ -593,6 +593,18 @@ a:hover { text-decoration: underline; }
   gap: 10px;
   margin-top: 6px;
 }
+/* DashDesk-Taste: eigene Zeile unter den vier Sprung-Tasten, genauso breit wie diese */
+@media (min-width: 681px) {
+  .hero__jump {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: end;
+  }
+}
+.hero__jump .jumpbtn--wide {
+  grid-column: 1 / -1;
+  justify-content: center;
+}
 .jumpbtn {
   display: inline-flex;
   align-items: center;
