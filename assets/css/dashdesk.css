@@ -6,18 +6,13 @@ body { margin: 0; background: #03040a; color: var(--text); font: 16px/1.65 "Sego
 a { color: #8fb3ff; }
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-/* Hintergrund: Farbwolken und Lichtstreifen */
+/* Hintergrund: Farbwolken */
 .space { position: fixed; inset: 0; z-index: -1; overflow: hidden; }
 .space i { position: absolute; display: block; }
 .orb { width: 80vmax; height: 80vmax; border-radius: 50%; animation: drift 18s ease-in-out infinite alternate; }
 .orb--a { left: -35vmax; top: -35vmax; background: radial-gradient(closest-side, rgba(70, 40, 150, .6), transparent); }
 .orb--b { right: -35vmax; bottom: -40vmax; background: radial-gradient(closest-side, rgba(22, 100, 230, .5), transparent); animation-delay: -9s; }
-.streak { width: 260px; height: 2px; left: -300px; background: linear-gradient(90deg, transparent, rgba(140, 180, 255, .8), transparent); transform: rotate(-9deg); animation: streak 9s linear infinite; }
-.streak:nth-of-type(3) { top: 22%; }
-.streak:nth-of-type(4) { top: 55%; animation-delay: -3s; animation-duration: 12s; }
-.streak:nth-of-type(5) { top: 84%; animation-delay: -6s; }
 @keyframes drift { to { transform: translate(8vmax, 6vmax) scale(1.12); } }
-@keyframes streak { to { transform: translate(calc(100vw + 600px), -18vh) rotate(-9deg); } }
 
 .top { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 12px max(20px, calc((100vw - 1080px) / 2)); background: rgba(3, 4, 10, .72); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255, 255, 255, .08); }
 .top strong { display: flex; align-items: center; gap: 10px; margin-right: auto; }
