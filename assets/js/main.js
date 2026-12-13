@@ -512,51 +512,6 @@
   initCoverflow("skillsCarousel");
 
   /* ---------------------------------------------------------
-     10) Marke: jedes Zeichen des Schriftzugs dreht sich im Platz
-         und klappt im 6-Sekunden-Takt zur Binärziffer um (und
-         zurück). Das Logo selbst bleibt unverändert fix.
-     --------------------------------------------------------- */
-  (function brandFlip() {
-    var textEl = document.querySelector(".nav__brand-text");
-    if (!textEl || reduceMotion) return;
-
-    function bit() { return Math.random() < 0.5 ? "0" : "1"; }
-    function makeCh(letter, i, accent) {
-      var s = document.createElement("span");
-      s.className = "ch" + (accent ? " ch--accent" : "");
-      s.style.setProperty("--i", i);
-      var f = document.createElement("span");
-      f.className = "ch__face";
-      f.appendChild(document.createTextNode(letter));
-      var b = document.createElement("span");
-      b.className = "ch__bit";
-      b.textContent = bit();
-      s.appendChild(f);
-      s.appendChild(b);
-      return s;
-    }
-
-    /* Schriftzug in einzelne Zeichen zerlegen; "Bins" behält Akzentfarbe */
-    var full = (textEl.getAttribute("data-text") || textEl.textContent || "BitBins");
-    var accentFrom = full.toLowerCase().indexOf("bins");
-    textEl.textContent = "";
-    var textBits = [];
-    for (var k = 0; k < full.length; k++) {
-      var isAccent = accentFrom >= 0 && k >= accentFrom;
-      var ch = makeCh(full[k], k + 1, isAccent);
-      textEl.appendChild(ch);
-      textBits.push(ch.querySelector(".ch__bit"));
-    }
-
-    /* Ziffern zwischendurch neu würfeln */
-    setInterval(function () {
-      for (var j = 0; j < textBits.length; j++) {
-        if (Math.random() < 0.55) textBits[j].textContent = bit();
-      }
-    }, 1600);
-  })();
-
-  /* ---------------------------------------------------------
      11) Zahlensystem-Umrechner  BIN <-> DEC <-> HEX
      --------------------------------------------------------- */
   (function numberConverter() {
