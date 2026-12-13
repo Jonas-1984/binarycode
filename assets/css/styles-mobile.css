@@ -131,6 +131,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .hero__jump .jumpbtn {
   justify-content: center;
 }
+.hero__jump .jumpbtn--wide {
+  grid-column: 1 / -1;
+  order: 1;
+}
 
 /* "cat about.txt"-Panel: auf dem Handy nur den ersten Absatz zeigen,
    Rest (2. Absatz, 3. Absatz, Chip-Liste) hinter "Mehr lesen" verbergen. */
