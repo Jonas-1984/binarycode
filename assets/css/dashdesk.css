@@ -91,3 +91,7 @@ footer { border-top: 1px solid var(--line); margin-top: 70px; padding: 22px 20px
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+#download .grid { grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); align-items: start; }
+#download .grid .glass:hover { transform: none; }
+#download .consent { font-size: 14px; }
+#download .grid .cta { display: block; text-align: center; margin: 14px 0; }
