@@ -95,3 +95,16 @@ footer { border-top: 1px solid var(--line); margin-top: 70px; padding: 22px 20px
 #download .grid .glass:hover { transform: none; }
 #download .consent { font-size: 14px; }
 #download .grid .cta { display: block; text-align: center; margin: 14px 0; }
+
+/* Handy: Logo + "DashDesk" in der ersten Zeile, die Seitentitel (Links) darunter in der zweiten */
+@media (max-width: 680px) {
+  .top { padding: 10px 16px; gap: 6px 16px; }
+  .top strong { flex-basis: 100%; margin-right: 0; }
+  .top .lang { margin-left: auto; }
+}
+.hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hero > * { min-width: 0; }
+.demo { grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr); }
+.clock { font-size: clamp(22px, 5vw, 34px); }
+@media (max-width: 860px) { .hero { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .demo { grid-template-columns: auto minmax(0, 1fr); } }
