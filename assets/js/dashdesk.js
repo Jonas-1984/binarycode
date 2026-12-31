@@ -13,7 +13,9 @@
       if (el.deHtml === undefined) el.deHtml = el.innerHTML;
       el.innerHTML = en ? el.getAttribute("data-en") : el.deHtml;
     });
-    langBtn.textContent = en ? "Deutsch" : "English";
+    langBtn.setAttribute("aria-checked", en ? "true" : "false");
+    langBtn.setAttribute("aria-label", en ? "Switch language" : "Sprache umschalten");
+    langBtn.querySelector(".langtog__knob").textContent = en ? "EN" : "DE";
   }
   langBtn.addEventListener("click", function () {
     en = !en;
